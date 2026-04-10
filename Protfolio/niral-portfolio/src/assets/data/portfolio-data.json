@@ -1,0 +1,168 @@
+{
+  "profile": {
+    "name": "PATEL NIRAL",
+    "title": "Software Engineer | Architecting the Future.",
+    "description": "Crafting modern, scalable solutions with cutting-edge technology and exceptional design. Specializing in Java Full-Stack architecture and premium digital experiences.",
+    "email": "niralpatel0103@gmail.com",
+    "resume_url": "#",
+    "social": {
+      "github": "https://github.com/Patel-Niral",
+      "linkedin": "https://www.linkedin.com/in/niral-patel-9b1a5022a/",
+      "twitter": "https://x.com/NiralPa61820462"
+    }
+  },
+  "about": {
+    "vision": "I am a Java Developer with hands-on experience building backend systems and REST APIs using Spring Boot. Skilled in database integration with MySQL and developing scalable, production-grade applications.",
+    "additional": "Also experienced in full stack development with Angular and mobile development using Kotlin and Firebase through real-world projects and internships."
+  },
+  "skills": [
+    {
+      "category": "⚙️ BACKEND ENGINEERING",
+      "items": [
+        "☕ Java",
+        "🍃 Spring Boot",
+        "🗄️ SQL",
+        "🧩 Microservices",
+        "🌐 RESTful APIs"
+      ]
+    },
+    {
+      "category": "🖥️ FRONTEND CAPABILITIES",
+      "items": [
+        "🅰️ Angular",
+        "📘 TypeScript",
+        "🟨 JavaScript",
+        "🟠 HTML5",
+        "🔵 CSS3",
+        "🟪 Bootstrap"
+      ]
+    },
+    {
+      "category": "📱 MOBILE & APP DEVELOPMENT",
+      "items": [
+        "🟣 Kotlin",
+        "🔥 Firebase",
+        "🤖 Android SDK",
+        "🎨 UX/UI Design"
+      ]
+    },
+    {
+      "category": "✨ AI & AUTONOMOUS SYSTEMS",
+      "items": [
+        "⚡ Google Antigravity",
+        "🤖 Agentic Workflows",
+        "🧠 LLM Integration",
+        "💬 Prompt Engineering"
+      ]
+    },
+    {
+      "category": "🔨 DEVOPS & TOOLING",
+      "items": [
+        "🐙 Git / GitHub",
+        "🔷 IntelliJ IDEA",
+        "🟦 VS Code",
+        "📊 Agile / Scrum"
+      ]
+    }
+  ],
+  "experience": [
+    {
+      "date": "20 Aug 2025 - Present",
+      "role": "Full Stack Developer",
+      "company": "DataCrops - Internship",
+      "description": "Working on production-grade web applications focusing on Angular (TypeScript) and REST API development for core functionality."
+    },
+    {
+      "date": "20 JAN 2025 - 20 April 2025",
+      "role": "Mobile Application Developer",
+      "company": "DIPC Software - Internship",
+      "description": "Developed a movie streaming Android app using Kotlin & Firebase, supporting 100+ entities with real-time sync."
+    }
+  ],
+  "projects": [
+    {
+      "id": "dev-tools",
+      "title": "Developer Tools Dashboard",
+      "description": "A multi-utility Android application providing commonly used developer tools in a single interface.",
+      "fullDescription": "A comprehensive suite of developer utilities designed to streamline mobile development. Features include a JSON Formatter, API Tester, Base64 Encoder/Decoder, and various other tools essential for daily development tasks. Built with performance and usability in mind.",
+      "tags": [
+        "Kotlin",
+        "REST APIs",
+        "UX/UI"
+      ],
+      "icon": "M12 19l9 2-9-18-9 18 9-2zm0 0v-8",
+      "isFeatured": true,
+      "color": "var(--accent-primary)",
+      "scope": "Mobile Application Architecture",
+      "role": "Lead Developer",
+      "timeline": "3 Months",
+      "images": [
+        "https://images.unsplash.com/photo-1607705703521-e5b8ce886ae2?auto=format&fit=crop&q=80&w=1000",
+        "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&q=80&w=1000",
+        "https://images.unsplash.com/photo-1517694712202-14dd9538aa97?auto=format&fit=crop&q=80&w=1000"
+      ],
+      "features": [
+        "Real-time API Testing with multiple header support",
+        "JSON Pretty Print and Minification with syntax highlighting",
+        "Local database for saving frequently used requests",
+        "Intuitive dark-themed UI optimized for developer focus"
+      ]
+    },
+    {
+      "id": "blog-website",
+      "title": "Blog Website",
+      "description": "Built a fully functional blog platform with CRUD operations and database management solutions.",
+      "fullDescription": "A custom-built blogging platform that allows users to create, read, update, and delete posts. It features a robust backend for managing posts, users, and comments, with a focus on data integrity and security.",
+      "tags": [
+        "PHP",
+        "MySQL",
+        "CSS3"
+      ],
+      "icon": "M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5",
+      "isFeatured": true,
+      "color": "var(--accent-secondary)",
+      "scope": "Full-Stack Web Development",
+      "role": "Full Stack Engineer",
+      "timeline": "2 Months",
+      "images": [
+        "https://images.unsplash.com/photo-1499750310107-5fef28a66643?auto=format&fit=crop&q=80&w=1000",
+        "https://images.unsplash.com/photo-1486312338219-ce68d2c6f44d?auto=format&fit=crop&q=80&w=1000",
+        "https://images.unsplash.com/photo-1432821596592-e2c18b78144f?auto=format&fit=crop&q=80&w=1000"
+      ],
+      "features": [
+        "Secure user authentication and authorization system",
+        "Rich text editor for creating content-rich blog posts",
+        "Responsive layout compatible with all device sizes",
+        "Optimized MySQL queries for high-speed content delivery"
+      ]
+    },
+    {
+      "id": "quiz-app",
+      "title": "Quiz App",
+      "description": "Interactive real-time quiz application featuring category-based sorting and leaderboards.",
+      "fullDescription": "An engaging quiz application that provides real-time feedback to users. It supports multiple categories, includes a global leaderboard, and uses Firebase for real-time synchronization and user authentication.",
+      "tags": [
+        "Kotlin",
+        "Firebase",
+        "UX Design"
+      ],
+      "icon": "M9 11l3 3L22 4m-2-2v4h-4 M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11",
+      "isFeatured": true,
+      "color": "var(--accent-primary)",
+      "scope": "Mobile UX & Real-time Systems",
+      "role": "Developer & UI Designer",
+      "timeline": "4 Months",
+      "images": [
+        "https://images.unsplash.com/photo-1606326666430-2c751d3ee091?auto=format&fit=crop&q=80&w=1000",
+        "https://images.unsplash.com/photo-1550745513-37cb71c49dfc?auto=format&fit=crop&q=80&w=1000",
+        "https://images.unsplash.com/photo-1546410531-bb4caa19020a?auto=format&fit=crop&q=80&w=1000"
+      ],
+      "features": [
+        "Real-time leaderboard updates using Firebase Firestore",
+        "Social authentication via Google and Github",
+        "Advanced category filtering and search functionality",
+        "In-depth performance analytics for individual quizzes"
+      ]
+    }
+  ]
+}

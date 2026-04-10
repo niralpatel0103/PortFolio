@@ -1,0 +1,16 @@
+- [x] Initial Research & Plan
+- [x] Setup Supabase Project & URL
+- [x] Install Supabase client (frontend) - *Later decided to move to API*
+- [x] Create Spring Boot Project Structure
+- [/] Develop Spring Boot API
+    - [x] Create Entities (Project, Profile, Skill, About, Experience)
+    - [x] Create Repositories
+    - [x] Create DTOs
+    - [x] Create PortfolioController
+    - [/] Configure JPA & Supabase Postgres in application.properties
+    - [/] Resolve Maven Dependencies & Build
+- [/] Integration
+    - [x] Update Angular Portfolio DataService (API path)
+    - [x] Update CMS CmsService (API path)
+- [ ] Data Migration (JSON -> Supabase)
+- [ ] Final Verification

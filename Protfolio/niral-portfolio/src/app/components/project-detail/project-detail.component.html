@@ -1,0 +1,85 @@
+<div class="project-detail-container container" *ngIf="project; else notFound">
+  <div class="top-nav">
+    <a routerLink="/projects" class="back-link">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+        <path d="M19 12H5M12 19l-7-7 7-7"/>
+      </svg>
+      Back to Projects
+    </a>
+  </div>
+
+  <header class="project-hero center">
+    <div class="hero-content">
+      <span class="scope-badge">{{project.scope}}</span>
+      <h1 class="text-gradient">{{project.title}}</h1>
+      <div class="header-meta">
+        <span *ngIf="project.role" class="meta-item">
+          <span class="label">Role</span> {{project.role}}
+        </span>
+        <span *ngIf="project.timeline" class="meta-item">
+          <span class="label">Timeline</span> {{project.timeline}}
+        </span>
+      </div>
+      <div class="header-actions">
+        <a *ngIf="project.githubLink" [href]="project.githubLink" target="_blank" class="btn-primary">View GitHub</a>
+        <a *ngIf="project.demoLink" [href]="project.demoLink" target="_blank" class="btn-outline">Live Demo</a>
+      </div>
+    </div>
+  </header>
+
+  <div class="visual-centerpiece">
+    <div class="image-showcase glass">
+      <div class="main-image-container">
+        <img [src]="selectedImage()" alt="Project screenshot" class="main-image">
+      </div>
+      <div class="thumbnail-strip">
+        <div *ngFor="let img of project.images" 
+             (click)="selectImage(img)"
+             [class.active]="selectedImage() === img"
+             class="thumbnail glass">
+          <img [src]="img" alt="Thumbnail">
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="project-story-grid">
+    <div class="full-section glass">
+      <div class="section-label">Overview</div>
+      <p class="overview-text text-dim">{{project.fullDescription}}</p>
+    </div>
+
+    <div class="features-section">
+      <div class="section-label center">Key Features</div>
+      <div class="features-grid">
+        <div *ngFor="let feature of project.features" class="feature-card glass">
+          <div class="feature-icon">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="var(--accent-primary)" stroke-width="2">
+              <polyline points="20 6 9 17 4 12"></polyline>
+            </svg>
+          </div>
+          <p>{{feature}}</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="full-section glass center">
+      <div class="section-label">Technologies Used</div>
+      <div class="tech-stack-centered">
+        <span *ngFor="let tag of project.tags" class="tag">{{tag}}</span>
+      </div>
+    </div>
+  </div>
+
+  <footer class="detail-footer center">
+    <a routerLink="/projects" class="btn-outline">Back to Gallery</a>
+  </footer>
+</div>
+
+<ng-template #notFound>
+  <div class="container not-found center">
+    <h1 class="text-gradient">Project Not Found</h1>
+    <p class="text-dim">The project you're looking for doesn't exist.</p>
+    <a routerLink="/projects" class="btn-primary">Back to Projects</a>
+  </div>
+</ng-template>

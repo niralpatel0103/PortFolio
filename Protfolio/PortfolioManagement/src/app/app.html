@@ -1,0 +1,33 @@
+<div class="cms-shell">
+  <!-- Main Navbar Shell -->
+  <header class="main-navbar">
+    <div class="navbar-left">
+      <span class="logo-text">WorkSphere <span class="badge">PRO</span></span>
+    </div>
+
+    <nav class="navbar-center">
+      <div class="nav-links">
+        <a routerLink="/editor" routerLinkActive="active" class="nav-btn">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M11 4H4a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-7"/><path d="M18.5 2.5a2.121 2.121 0 0 1 3 3L12 15l-4 1 1-4 9.5-9.5z"/></svg>
+          Management
+        </a>
+        <a routerLink="/preview" routerLinkActive="active" class="nav-btn">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>
+          Live Preview
+        </a>
+      </div>
+    </nav>
+
+    <div class="navbar-right">
+      <div class="sync-status">
+        <span class="dot pulse"></span> Cloud Sync Active
+      </div>
+      <button (click)="save()" class="btn-primary-glow">Save Changes</button>
+    </div>
+  </header>
+
+  <!-- Main Content Area -->
+  <main class="main-viewport">
+    <router-outlet></router-outlet>
+  </main>
+</div>

@@ -1,0 +1,26 @@
+<div class="projects-page container">
+  <header class="page-header">
+    <h1 class="text-gradient">All Projects</h1>
+    <p class="text-dim">A collection of my work, ranging from web apps to mobile solutions.</p>
+  </header>
+
+  <div class="projects-grid">
+    <div *ngFor="let project of projects()" class="project-card glass glow-border">
+      <div class="project-icon">
+        <svg width="40" height="40" viewBox="0 0 24 24" fill="none" [attr.stroke]="project.color" stroke-width="1.5">
+          <path [attr.d]="project.icon"/>
+        </svg>
+      </div>
+      <h3 class="project-title">{{project.title}}</h3>
+      <p class="project-description text-dim">
+        {{project.description}}
+      </p>
+      <div class="project-tags">
+        <span *ngFor="let tag of project.tags" class="tag">{{tag}}</span>
+      </div>
+      <div class="card-actions">
+        <a [routerLink]="['/projects', project.id]" class="view-btn">View Details &rarr;</a>
+      </div>
+    </div>
+  </div>
+</div>

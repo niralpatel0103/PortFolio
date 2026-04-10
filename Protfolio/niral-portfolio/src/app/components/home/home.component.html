@@ -1,0 +1,126 @@
+<ng-container *ngIf="data() as portfolioData; else loading">
+  <!-- Futuristic Hero Section -->
+  <section class="container hero">
+    <div class="hero-content">
+      <div class="hire-badge-glow">
+        <span class="dot"></span>
+        Available for hire
+      </div>
+      <h1 class="hero-title text-gradient">{{portfolioData.profile.name}}.</h1>
+      <h2 class="hero-subtitle">{{portfolioData.profile.title}}</h2>
+      <p class="hero-description text-dim">
+        {{portfolioData.profile.description}}
+      </p>
+      <div class="hero-actions">
+        <a routerLink="/projects" class="btn-primary">Explore Projects</a>
+        <a [href]="'mailto:' + portfolioData.profile.email" class="btn-outline">Hire Me</a>
+      </div>
+    </div>
+    
+    <div class="hero-visual">
+      <div class="hexagon-container pulse">
+        <div class="hexagon glass">
+          <div style="width: 100%; height: 100%; background: radial-gradient(circle at 50% 50%, #3B82F6 0%, #030712 100%); display: flex; align-items: center; justify-content: center; color: white;">
+            <svg width="140" height="140" viewBox="0 0 24 24" fill="currentColor">
+              <path d="M12 12c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm0 2c-2.67 0-8 1.34-8 4v2h16v-2c0-2.66-5.33-4-8-4z"/>
+            </svg>
+          </div>
+        </div>
+        <div class="hexagon-border border-glow"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section id="about" class="container">
+    <div class="section-header center">
+      <h2 class="text-gradient">Core Vision</h2>
+      <div class="line"></div>
+    </div>
+    <div class="about-grid">
+      <div class="about-text glass">
+        <p>{{portfolioData.about.vision}}</p>
+        <p style="margin-top: 1rem;">{{portfolioData.about.additional}}</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Experience Timeline -->
+  <section id="experience" class="container">
+    <div class="section-header">
+      <h2 class="text-gradient">Experience Timeline</h2>
+    </div>
+    
+    <div class="modern-timeline">
+      <div *ngFor="let exp of portfolioData.experience" class="timeline-lane glass">
+        <span class="lane-date">{{exp.date}}</span>
+        <div class="lane-content">
+          <h3>{{exp.role}}</h3>
+          <p class="company">{{exp.company}}</p>
+          <p class="text-dim">{{exp.description}}</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Featured Projects Grid -->
+  <section id="projects" class="container">
+    <div class="section-header" style="display: flex; justify-content: space-between; align-items: center;">
+      <h2 class="text-gradient">Featured Projects</h2>
+      <a routerLink="/projects" class="view-btn">View All Projects &rarr;</a>
+    </div>
+    
+    <div class="projects-grid">
+      <div *ngFor="let project of featuredProjects()" class="project-card glass glow-border">
+        <div class="project-icon">
+          <svg width="40" height="40" viewBox="0 0 24 24" fill="none" [attr.stroke]="project.color" stroke-width="1.5">
+            <path [attr.d]="project.icon"/>
+          </svg>
+        </div>
+        <h3 class="project-title">{{project.title}}</h3>
+        <p class="project-description text-dim">{{project.description}}</p>
+        <div class="project-tags">
+          <span *ngFor="let tag of project.tags" class="tag">{{tag}}</span>
+        </div>
+        <a [routerLink]="['/projects', project.id]" class="view-btn">View Details &rarr;</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Skills Cloud -->
+  <section id="skills" class="container">
+    <div class="section-header center">
+      <h2 class="text-gradient">Technical Arsenal</h2>
+    </div>
+    <div class="skills-showcase">
+      <div *ngFor="let category of portfolioData.skills" class="skill-category glass glow-border">
+        <h3 class="category-title">{{category.category}}</h3>
+        <div class="skills-list">
+          <span *ngFor="let skill of category.items" class="skill-pill">{{skill}}</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact" class="container contact-section">
+    <div class="contact-card glass">
+      <h1 class="text-gradient">Ready to build the future?</h1>
+      <p class="text-dim">Get in touch for collaborations or professional opportunities.</p>
+      <div class="contact-actions">
+        <a [href]="'mailto:' + portfolioData.profile.email" class="btn-primary">Say Hello</a>
+        <div class="social-links-futuristic">
+          <a [href]="portfolioData.profile.social.github" class="social-icon glass glow-border" target="_blank">GH</a>
+          <a [href]="portfolioData.profile.social.linkedin" class="social-icon glass glow-border" target="_blank">LI</a>
+          <a [href]="portfolioData.profile.social.twitter" class="social-icon glass glow-border" target="_blank">TW</a>
+        </div>
+      </div>
+    </div>
+  </section>
+</ng-container>
+
+<ng-template #loading>
+  <div class="container center" style="padding: 10rem 0;">
+    <div class="loader-glow">Loading...</div>
+  </div>
+</ng-template>
